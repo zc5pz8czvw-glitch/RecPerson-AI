@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>RecPerson AI — Portofoliu</title>
+<meta name="description" content="RecPerson AI — aplicații și soluții inteligente construite cu AI." />
+
+<!-- PWA -->
+<link rel="manifest" href="manifest.json" />
+<meta name="theme-color" content="#0b1220" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="RecPerson AI" />
+<link rel="icon" href="icons/favicon-32.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<canvas class="bg-network" id="bgNetwork" aria-hidden="true"></canvas>
+
+<header class="site">
+  <div class="nav">
+    <a href="#top" class="brand">
+      <img src="icons/icon-192.png" alt="" class="mark" />
+      RecPerson AI
+    </a>
+    <span class="status-pill"><span class="pulse-dot"></span> construiesc activ</span>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero wrap" style="border-top:none;">
+    <div class="eyebrow"><span class="pulse-dot" style="animation-duration:3s"></span> Portofoliu — RecPerson AI</div>
+    <h1>Creez aplicații și soluții inteligente folosind AI</h1>
+    <p class="lead">Dezvolt prototipuri, aplicații web și soluții digitale bazate pe inteligență artificială.</p>
+
+    <div class="node-divider" aria-hidden="true">
+      <span class="dot"></span><span class="seg"></span><span class="dot"></span><span class="seg"></span><span class="dot"></span>
+    </div>
+    <br />
+
+    <div class="hero-actions">
+      <a href="#proiecte" class="btn btn-primary">Vezi proiectele</a>
+      <a href="#contact" class="btn btn-ghost">Contactează-mă</a>
+    </div>
+  </section>
+
+  <!-- ================= DESPRE ================= -->
+  <section id="despre">
+    <div class="wrap">
+      <div class="eyebrow">Despre mine</div>
+      <h2>Construiesc produse digitale, nu doar cod</h2>
+      <div class="about-card">
+        <p>Sunt creator de aplicații AI și freelancer independent. Construiesc soluții digitale — de la prototipuri rapide până la aplicații complete — pentru oameni și afaceri care vor să folosească inteligența artificială fără bătăi de cap tehnice.</p>
+        <p class="muted">Nu mă limitez la un singur tip de proiect. Lucrez pe aplicații de analiză și personalizare, instrumente pentru afaceri, automatizări și orice altă idee care poate fi transformată într-un produs digital util.</p>
+        <p class="muted">Fiecare proiect din acest portofoliu este construit de la zero, testat și gândit pentru utilizatori reali.</p>
+        <div class="chip-row">
+          <span class="chip">Aplicații AI</span>
+          <span class="chip">Prototipuri</span>
+          <span class="chip">Automatizări</span>
+          <span class="chip">Soluții web</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROIECTE ================= -->
+  <section id="proiecte">
+    <div class="wrap">
+      <div class="eyebrow">Proiecte</div>
+      <h2>Ce am construit până acum</h2>
+      <p class="section-lead">O selecție de aplicații și prototipuri AI, fiecare rezolvând o problemă concretă.</p>
+      <div class="project-grid" id="projectGrid"><!-- generat din data.js --></div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICII ================= -->
+  <section id="servicii">
+    <div class="wrap">
+      <div class="eyebrow">Servicii</div>
+      <h2>Cu ce te pot ajuta</h2>
+      <p class="section-lead">Colaborez cu creatori de conținut și afaceri mici care vor un produs digital funcțional.</p>
+      <div class="service-list" id="serviceList"><!-- generat din data.js --></div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="eyebrow">Contact</div>
+      <h2>Hai să discutăm despre proiectul tău</h2>
+      <p class="section-lead">Scrie-mi direct sau folosește formularul de mai jos.</p>
+
+      <div class="contact-grid">
+        <div class="contact-links">
+          <a class="contact-link" href="mailto:contact@recperson.ai">
+            <span>contact@recperson.ai</span>
+            <span class="label">Email</span>
+          </a>
+          <a class="contact-link" href="https://instagram.com/" target="_blank" rel="noopener">
+            <span>@recperson.ai</span>
+            <span class="label">Instagram</span>
+          </a>
+          <a class="contact-link" href="https://www.linkedin.com/" target="_blank" rel="noopener">
+            <span>RecPerson AI</span>
+            <span class="label">LinkedIn</span>
+          </a>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <p class="form-note">Formular pregătit pentru viitor — momentan trimite un email direct.</p>
+          <input type="text" name="name" placeholder="Numele tău" required />
+          <input type="email" name="email" placeholder="Email" required />
+          <textarea name="message" placeholder="Spune-mi despre proiectul tău..." required></textarea>
+          <button type="submit" class="btn btn-primary">Trimite mesajul</button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <p>RecPerson AI — construit cu AI, gânduri și un telefon.</p>
+</footer>
+
+<div class="install-banner" id="installBanner">
+  <p>Instalează RecPerson AI ca aplicație pe telefon.</p>
+  <button class="btn btn-primary" id="installBtn">Instalează</button>
+  <button class="install-close" id="installClose" aria-label="Închide">✕</button>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
